@@ -1,9 +1,9 @@
-# 6valley Deployment Guide (cPanel & GitHub)
+# 6ammart Deployment Guide (cPanel & GitHub)
 
 আপনার প্রজেক্টটি cPanel এবং GitHub-এর মাধ্যমে ডেভলপমেন্ট এবং ডেপ্লয় করার জন্য নিচের ধাপগুলো অনুসরণ করুন।
 
 ### আপনার তথ্য (Your Information):
-- **GitHub Repo:** `git@github.com:babulhossenshuvo/6valley.git`
+- **GitHub Repo:** `https://github.com/babulhossenshuvo/6ammart-admin.git`
 - **Subdomain:** `ecom.joldisoft.com`
 - **Server Directory:** `/home/joldisoft/ecom.joldisoft.com`
 - **cPanel URL:** `https://fsn1.parkns.com:2083`
@@ -24,9 +24,9 @@
 
 | ফিল্ড | তথ্য (Value) |
 | :--- | :--- |
-| **Clone URL** | `https://github.com/babulhossenshuvo/6valley.git` |
+| **Clone URL** | `https://github.com/babulhossenshuvo/6ammart-admin.git` |
 | **Repository Path** | `/home/joldisoft/ecom.joldisoft.com` |
-| **Repository Name** | `6valley` (অথবা আপনার পছন্দমতো) |
+| **Repository Name** | `6ammart` (অথবা আপনার পছন্দমতো) |
 
 সব তথ্য দিয়ে **"Create"** বাটনে ক্লিক করুন। এটি আপনার গিট রিপোজিটরি সার্ভারে ক্লোন করবে।
 
